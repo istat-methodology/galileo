@@ -77,3 +77,7 @@ Report accuracy, macro-F1, per-class precision and recall, confusion matrices, c
 The goal is not to identify the largest or most sophisticated model, but the least resource-intensive configuration meeting predeclared statistical quality requirements.
 
 This document is a research protocol under development, not a report of completed experiments.
+
+## Synthetic training data
+
+Compare real-only, synthetic-only and mixed training sets, controlling for training size and compute where possible. Generate from development data only and evaluate on an independent real test set. See [Synthetic Data Generation](synthetic-data.md).
