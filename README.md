@@ -32,6 +32,8 @@ Quality by design, methodological independence, fit-for-purpose AI, infrastructu
 
 - [Quality and validation](docs/quality-and-validation.md)
 
+- [Synthetic data generation](docs/synthetic-data.md)
+
 ## Research outputs
 
 See the [research catalogue](research/README.md) for presentations, papers and technical reports.
@@ -44,7 +46,7 @@ See [Use cases in official statistics](docs/use-cases.md) for scope and research
 
 ## Roadmap
 
-1. Define reference datasets, task specifications and baselines.
+1. Define reference datasets, task specifications and baselines; develop and validate synthetic datasets for portable experimentation.
 2. Establish reproducible local and cloud inference benchmarks.
 3. Compare model families, inference engines and quantization configurations.
 4. Evaluate task-specific adaptation against frozen-model baselines.
