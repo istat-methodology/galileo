@@ -19,3 +19,7 @@ Measure end-to-end runtime, time to first token, throughput, peak RAM/VRAM, fail
 Identify Pareto-efficient configurations and select the least resource-intensive configuration meeting predeclared quality and operational constraints. Treat frontier models as reference points, not ground truth.
 
 Version code, dataset manifests, configurations and results. Report negative results and distinguish measurements from estimates. Keep confidential data outside this public repository.
+
+## Quality and validation
+
+Exploring a tool is distinct from designing a scientific experiment. Specify reference data, repeated runs, evaluation criteria and quality gates before interpreting results. See [Quality and Validation](quality-and-validation.md).
