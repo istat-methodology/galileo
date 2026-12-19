@@ -10,6 +10,12 @@ No technological choice should be considered permanent. Every choice should rema
 
 Our central research question is: **What is the least resource-intensive approach that meets the quality requirements of a given statistical task?**
 
+## Guiding principles
+
+Open solutions whenever possible. In-house expertise always.
+
+Quality by design, methodological independence, fit-for-purpose AI, infrastructure flexibility, technological sovereignty and responsible governance guide the research.
+
 ## Objectives
 
 - Establish reproducible, task-specific AI benchmarks.
@@ -23,6 +29,12 @@ Our central research question is: **What is the least resource-intensive approac
 - [AI sovereignty and model selection](docs/ai-sovereignty.md)
 - [Hardware and computational infrastructure](docs/hardware.md)
 - [Fine-tuning and task adaptation](docs/fine-tuning.md)
+
+- [Quality and validation](docs/quality-and-validation.md)
+
+## Research outputs
+
+See the [research catalogue](research/README.md) for presentations, papers and technical reports.
 
 ## Initial use cases
 
