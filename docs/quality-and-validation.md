@@ -21,3 +21,7 @@ Use reference labels for classification, annotated entities and attributes for e
 ## Quality by design
 
 Validation is part of experimental design, not an afterthought. Preserve traceability, reproducibility and comparability over time. These are proposed research principles, not institutional acceptance rules.
+
+## Synthetic data quality
+
+Assess utility and disclosure risk independently before transfer or release. Check label consistency, coverage, memorization and near duplicates; document provenance and applicable approvals. See [Synthetic Data Generation](synthetic-data.md).
