@@ -26,7 +26,9 @@ Our central research question is: **What is the least resource-intensive approac
 
 ## Initial use cases
 
-Economic activity coding (ATECO), occupational coding (ISCO), and sentence-level information identification and extraction from financial statements.
+GALILEO addresses five initial use cases: economic activity coding (ATECO), occupational coding (ISCO/CP), financial statements analysis, territorial networks analysis, and text anonymisation and masking.
+
+See [Use cases in official statistics](docs/use-cases.md) for scope and research objectives. Use cases are documented independently of methodological approaches; future experimental protocols will connect the two.
 
 ## Roadmap
 
