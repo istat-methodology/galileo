@@ -21,7 +21,7 @@ Our central research question is: **What is the least resource-intensive approac
 
 - [Research methodology](docs/research-methodology.md)
 - [AI sovereignty and model selection](docs/ai-sovereignty.md)
-- [Inference and hardware](docs/inference.md)
+- [Hardware and computational infrastructure](docs/hardware.md)
 - [Fine-tuning and task adaptation](docs/fine-tuning.md)
 
 ## Initial use cases
