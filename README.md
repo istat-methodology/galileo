@@ -25,6 +25,8 @@ Quality by design, methodological independence, fit-for-purpose AI, infrastructu
 
 ## Work areas
 
+Start with the [GALILEO Research Handbook](docs/README.md), the master index of our methodological documentation.
+
 - [Research methodology](docs/research-methodology.md)
 - [AI sovereignty and model selection](docs/ai-sovereignty.md)
 - [Hardware and computational infrastructure](docs/hardware.md)
