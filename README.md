@@ -1,2 +1,41 @@
-# local-inference-lab
-An experimental research environment for efficient, reliable and fit-for-purpose AI inference for official statistics.
+# GALILEO
+
+*An Italian perspective on AI sovereignty for official statistics.*
+
+GALILEO is an experimental research environment for efficient, reliable and fit-for-purpose AI inference for official statistics.
+
+## Research vision
+
+No technological choice should be considered permanent. Every choice should remain an empirically testable hypothesis.
+
+Our central research question is: **What is the least resource-intensive approach that meets the quality requirements of a given statistical task?**
+
+## Objectives
+
+- Establish reproducible, task-specific AI benchmarks.
+- Compare local and cloud inference, dense and mixture-of-experts architectures, quantization and fine-tuning.
+- Investigate quality, uncertainty, computational efficiency and operational cost jointly.
+- Support independent model evaluation, portability and responsible technological sovereignty.
+
+## Work areas
+
+- [Research methodology](docs/research-methodology.md)
+- [AI sovereignty and model selection](docs/ai-sovereignty.md)
+- [Inference and hardware](docs/inference.md)
+- [Fine-tuning and task adaptation](docs/fine-tuning.md)
+
+## Initial use cases
+
+Economic activity coding (ATECO), occupational coding (ISCO), and sentence-level information identification and extraction from financial statements.
+
+## Roadmap
+
+1. Define reference datasets, task specifications and baselines.
+2. Establish reproducible local and cloud inference benchmarks.
+3. Compare model families, inference engines and quantization configurations.
+4. Evaluate task-specific adaptation against frozen-model baselines.
+5. Publish reproducible results and approved research artifacts.
+
+## Repository policy
+
+This public repository is intended for research documentation, code and approved public or synthetic benchmark artifacts. Confidential data, credentials and restricted institutional material must not be committed. The initial documentation describes proposed research, not completed experiments or official institutional policy.
