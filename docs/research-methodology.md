@@ -23,3 +23,7 @@ Version code, dataset manifests, configurations and results. Report negative res
 ## Quality and validation
 
 Exploring a tool is distinct from designing a scientific experiment. Specify reference data, repeated runs, evaluation criteria and quality gates before interpreting results. See [Quality and Validation](quality-and-validation.md).
+
+## Synthetic datasets and experimental workflow
+
+Separate protected reference data from portable research artifacts. Split real data before generation, validate synthetic utility and disclosure risk, obtain applicable approval for transfer, and retain an independent real test set for final evaluation. See [Synthetic Data Generation](synthetic-data.md).
