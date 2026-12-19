@@ -41,3 +41,7 @@ Potential evaluation: sensitive-span recall and precision, residual disclosure r
 Use cases are intentionally independent of particular model families. Future experimental protocols will link each use case to applicable methodological building blocks, reference datasets, baselines, metrics and infrastructure configurations. A many-to-many mapping will support reuse of methods across statistical problems without assuming that results transfer automatically.
 
 The evaluation measures above are candidates, not finalized acceptance criteria. No confidential source documents, personal data or restricted institutional material should be committed to this public repository.
+
+## Cross-cutting synthetic datasets
+
+All use cases may benefit from approved synthetic research artifacts, including fictional financial statements, controlled coding descriptions, fictional network protocols and synthetic sensitive spans. See [Synthetic Data Generation](synthetic-data.md).
