@@ -24,6 +24,8 @@ Potential evaluation: macro-F1, per-class recall, calibration, extraction correc
 
 Support official statistical monitoring of territorial networks involved in preventing and responding to violence against women by extracting structured information from network agreements and protocols. Convert PDF documents to text, using OCR when necessary, and identify participating organizations and their categories, such as anti-violence centres, municipal police and hospitals.
 
+A proposed validation protocol separates organization identification from category assignment, evaluates both against reviewed reference annotations, and examines prompt sensitivity, repeated-run variability and downstream error propagation. See [Quality and Validation](quality-and-validation.md).
+
 Research challenges include document layout, heterogeneous terminology, entity boundaries, organization normalization, category assignment and evidence traceability. The scope is methodological and statistical: producing reliable structured information from documentary sources, not assessing political positions or inferring individual-level outcomes.
 
 Potential evaluation: entity-level precision and recall, organization-category accuracy, document-level completeness and source-evidence correctness.
