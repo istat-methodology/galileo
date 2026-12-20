@@ -15,6 +15,7 @@ This handbook is a living, modular research document. Each chapter is maintained
 | 5 | [Fine-tuning and task adaptation](fine-tuning.md) | Learning objectives, adaptation strategies and experimental comparisons |
 | 6 | [Hardware and computational infrastructure](hardware.md) | Inference engines, hardware, quantization and computational efficiency |
 | 7 | [AI sovereignty and model selection](ai-sovereignty.md) | Independence, model selection, portability and governance |
+| 8 | [Leaderboards and benchmarks](leaderboards.md) | External evaluation resources for model and agent harness selection |
 
 ## Maintaining the handbook
 
